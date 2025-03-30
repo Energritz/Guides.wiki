@@ -67,10 +67,12 @@ Once done, exit/logout of root, and login with the user account.
 
 **Run steamcmd and download the game**
 
-* At the time of making this guide the actual dedicated server software does not allow clients to connect properly, so the actual game needs
-to be installed, this is roughly ~15Gb, make sure you have the drive space for it.
+* ~~At the time of making this guide the actual dedicated server software does not allow clients to connect properly, so the actual game needs
+to be installed, this is roughly ~15Gb, make sure you have the drive space for it.~~
 
-steamcmd +force_install_dir ~/wf2server +@sSteamCmdForcePlatformType windows +login Yoursteamaccounthere +app_update 1203190 validate +quit
+* As of Game Update #1, the Dedicated server functions correctly, the actual server data size is ~800MBs.
+
+steamcmd +force_install_dir ~/wf2server +@sSteamCmdForcePlatformType windows +login Yoursteamaccounthere +app_update 3519390 validate +quit
 ( This is all one line, copy it and paste it in the cli)
 
 * Since the game requires to be purchased you will need login with your steam credentials to download the game. replace "Yoursteamaccounthere"
@@ -184,4 +186,4 @@ Enjoy!
 ## Additional Steps
 
 If this is a planned long term server, I recommnend to secure your linux server.
-there is linux server hardening guides on the net that can get your started.# ## # # # 
+there is linux server hardening guides on the net that can get your started.
