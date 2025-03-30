@@ -1,4 +1,4 @@
-## Wreckfest 2 Dedicated Server Linux ‐ Headless Guide
+## Information and about this guide
 
 This Guide is based off a Ubuntu Server 24.04 edition, please adjust accordingly for your distro.
 
