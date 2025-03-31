@@ -183,6 +183,26 @@ enter the server IP Address followed by the port ( IP:30100 ) and connect. If it
 
 Enjoy!
 
+## Viewing the Server Console
+
+If you wish to view the console, do the following.
+
+for the vncserver, make sure the password for it, is very strong.
+
+Do `ss -tulpn` in the console and look for ports open from 590x.\
+
+x = the port number which can vary from 0-9.
+
+Add `sudo ufw allow 590x` to allow connections for the vncserver.
+
+use a vnc client and connect to the vncserver via IP:590x.
+
+enter the password you set before, and a console window will appear.
+
+* The colors will be weird and washed out, there is currently no method to fix this
+
+the console is interactive and you can type things into it.
+
 ## Additional Steps
 
 If this is a planned long term server, I recommnend to secure your linux server.
