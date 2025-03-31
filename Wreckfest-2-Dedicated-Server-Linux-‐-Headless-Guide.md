@@ -67,8 +67,8 @@ Once done, exit/logout of root, and login with the user account.
 
 **Run steamcmd and download the game**
 
-* ~~At the time of making this guide the actual dedicated server software does not allow clients to connect properly, so the actual game needs
-to be installed, this is roughly ~15Gb, make sure you have the drive space for it.~~
+* ~~At the time of making this guide the actual dedicated server software does not allow clients to connect properly, so the actual game needs~~
+~~to be installed, this is roughly ~15Gb, make sure you have the drive space for it.~~
 
 * As of Game Update #1, the Dedicated server functions correctly, the actual server data size is ~800MBs.
 
