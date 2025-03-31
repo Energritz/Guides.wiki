@@ -130,7 +130,8 @@ Start the server, enter the following command:
 
 `DISPLAY=:1 wine .\\Wreckfest2.exe --server`
 
-The Server will now start, you wont see any text in the window as that's how it works ( at the time of this guide is written )
+~~The Server will now start, you wont see any text in the window as that's how it works ( at the time of this guide is written )~~
+You can view the server console, follow the section "viewing the server console" at the bottom of this guide.
 
 You can check the server cpu usages, once it settles it will be low usage. 
 
