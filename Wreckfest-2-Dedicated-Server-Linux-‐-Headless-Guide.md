@@ -8,7 +8,7 @@ are whats needed for WF2 vs WF1 to run.
 
 - Note: The default save location for the server is used in this guide, you can optionally set your own directory.
 however i tried and did not get it to work. you can set the save folder on the start up command
-- "Wreckfest2.exe --server --save-dir=" if you know how to set it up under wine linux.
+"Wreckfest2.exe --server --save-dir=" if you know how to set it up under wine linux.
 
 **Pre-Req:**
 - You know how to use cli linux.
