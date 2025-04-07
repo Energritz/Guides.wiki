@@ -94,10 +94,6 @@ enter the following each one at a time:
 
 `sudo ufw allow 22`
 
-`sudo ufw allow 27015`
-
-`sudo ufw allow 27016`
-
 `sudo ufw allow 30100`
 
 Once done, enable the firewall.
