@@ -72,11 +72,12 @@ Once done, exit/logout of root, and login with the user account.
 
 * As of Game Update #1, the Dedicated server functions correctly, the actual server data size is ~800MBs.
 
-steamcmd +force_install_dir ~/wf2server +@sSteamCmdForcePlatformType windows +login Yoursteamaccounthere +app_update 3519390 validate +quit
+steamcmd +force_install_dir ~/wf2server +@sSteamCmdForcePlatformType windows +login Anonymous +app_update 3519390 validate +quit
 ( This is all one line, copy it and paste it in the cli)
 
-* Since the game requires to be purchased you will need login with your steam credentials to download the game. replace "Yoursteamaccounthere"
-with your acutual account name, You will be prompted to enter your password and steam guard code if you have it.
+* ~~Since the game requires to be purchased you will need login with your steam credentials to download the game. replace "Yoursteamaccounthere"~~
+~~with your acutual account name, You will be prompted to enter your password and steam guard code if you have it.~~
+No longer required, Anonymous now works.
 
 **Configure ufw firewall**
 
