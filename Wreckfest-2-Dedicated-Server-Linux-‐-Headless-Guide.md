@@ -206,3 +206,5 @@ the console is interactive and you can type things into it.
 
 If this is a planned long term server, I recommnend to secure your linux server.
 there is linux server hardening guides on the net that can get your started.
+
+* If you want to help contribute to this guide, help with errors etc, make a [new issue](https://github.com/Energritz/Guides/issues) and ill look into it.
