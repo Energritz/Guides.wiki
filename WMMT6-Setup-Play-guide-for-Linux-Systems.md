@@ -23,7 +23,8 @@ lets add a non-steam game, add TekP Client.
 
 Next you will need to change the compatibility, you can do this by right clicking the tekp tile in the library.
 
-Go to compatibility, and select Proton 9.0-4. You can try other versions or proton like Proton Experimental or Proton-GE.
+Go to compatibility, and select Proton 9.0-4. You can try other versions or proton like Proton Experimental or 
+Proton-GE.
 
 (I use Proton 9.0-4 because when the background video loads after loading the game, the game crashes for me, i know
 this is likely a video codec i don't have, however since i don't know a version that works, 9.0-4 loads placeholder video
