@@ -93,4 +93,4 @@ You should now be good to go, click launch game.
 
 * If you encounter game warning errors, you can ask in your providers support channel or check the troubleshoot guide (if available)
 
-* If you want to help contribute to this guide, help with errors etc, make a new issue and ill look into it.
+* If you want to help contribute to this guide, help with errors etc, make a [new issue](https://github.com/Energritz/Guides/issues) and ill look into it.
