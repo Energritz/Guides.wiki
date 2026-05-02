@@ -91,4 +91,6 @@ You should now be good to go, click launch game.
 
 * If the game gets stuck at checking...  at any point in the boot menu, close the game and TekP. wait for a few seconds. reload TekP and play.
 
-* If you encounter game errors, you can ask in your providers support channel or check the troubleshoot guide (if available)
+* If you encounter game warning errors, you can ask in your providers support channel or check the troubleshoot guide (if available)
+
+* If you want to help contribute to this guide, help with errors etc, make a new issue and ill look into it.
