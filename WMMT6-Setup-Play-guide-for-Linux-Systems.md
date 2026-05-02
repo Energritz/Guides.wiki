@@ -1,4 +1,4 @@
-# MMT6 setup/play guide for Linux Systems - First Draft
+## WMMT6 setup/play guide for Linux Systems - First Draft
 
 **Pre-Requisites**
 * A Linux system, Duh!
